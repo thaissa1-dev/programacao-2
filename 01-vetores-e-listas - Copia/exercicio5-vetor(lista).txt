@@ -1,0 +1,9 @@
+
+Exercício 5
+
+var S = [2,4,6,8,10,12];
+var A = 2;
+
+para(var i = 0; i < 6; i = i + 1){
+escreva( S[i] * A);
+}

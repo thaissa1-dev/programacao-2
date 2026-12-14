@@ -1,0 +1,15 @@
+ var i;
+ var j;
+ var M = [
+             [15, 40, 75],
+             [55, 85, 30],
+             [90, 10, 45]
+             ];
+
+  var soma_linha = 0;
+  para(i = 0; i <3; i = i +1){
+  para(j = 0; j <3; j = j +1){
+  soma_linha = soma_linha + M[i][j];
+  }
+  escreva("Soma linha" +texto(i)+ ":" +texto(soma_linha));}
+  

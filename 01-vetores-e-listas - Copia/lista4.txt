@@ -1,0 +1,18 @@
+exercício 4- vetores
+
+var v = [];
+var f;
+var i;
+
+para(i=0; i<8; i=i+1){
+v[i] = aleatório_entre(1, 100);
+}
+
+escreva(v);
+para(i=0;i<4; i=i+1){
+f=v[i];
+v[i]= v[7-i];
+v[7-i] = f;
+}
+
+escreva(v);

@@ -1,0 +1,15 @@
+
+
+var m = [
+             [15, 40, 75],
+             [55, 85, 30],
+             [90, 10, 45]
+             ];
+
+  var soma = 0;
+  var i;
+  var t = tamanho(m);
+  para (i = 0; i < t; i = i +1){
+  soma = soma + m[i][i];
+  }
+  escreva("Soma da diagonal:" + texto(soma));

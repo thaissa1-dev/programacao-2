@@ -1,0 +1,243 @@
+var matriz = [
+
+    [15, 40, 75],
+
+    [55, 85, 30],
+
+    [90, 10, 45]
+
+];
+
+
+
+
+
+função soma_da_diagonal_principal(){
+
+  var soma = 0;
+
+  var i;
+
+  para(i = 0; i < 3; i = i + 1) {
+
+    soma = soma + matriz[i][i];
+
+  }
+
+  escreva("Soma da diagonal principal: " + texto(soma));
+
+}
+
+
+//Exercício 2 de matriz
+
+
+
+funcao soma_da_diagonal_secundaria(){
+
+  var soma = 0;
+
+  var i;
+
+  para (i = 0; i < 3; i = i + 1) {
+
+    soma = soma + matriz[i][2 - i];
+
+  }
+
+escreva("Soma da diagonal secundária: " + texto(soma));
+
+}
+
+
+
+
+
+função soma_de_cada_linha(){
+
+  var i;
+
+  var j;
+
+  var soma;
+
+  para (i = 0; i < 3; i = i + 1) {
+
+    soma = 0;
+
+    para (j = 0; j < 3; j = j + 1) {
+
+      soma = soma + matriz[i][j];
+
+    }
+
+    escreva("Soma da linha " + texto(i) + ": " + texto(soma));
+
+  }
+
+}
+
+
+
+
+
+função soma_de_cada_coluna(){
+
+  var i;
+
+  var j;
+
+  var soma;
+
+  para (i = 0; i < 3; i = i + 1) {
+
+    soma = 0;
+
+    para (j = 0; j < 3; j = j + 1) {
+
+      soma = soma + matriz[i][j];
+
+    }
+
+    escreva("Soma da coluna " + texto(j) + ": " + texto(soma));
+
+  }
+
+}
+
+
+
+
+
+função soma_de_todos_elementos(){
+
+  var soma = 0;
+
+  var i;
+
+  var j;
+
+  para (i = 0; i < 3; i = i + 1) {
+
+    para (j = 0; j < 3; j = j + 1) {
+
+      soma = soma + matriz[i][j];
+
+    }
+
+  }
+
+  escreva("Soma de todos os elementos: " + texto(soma));
+
+}
+
+
+
+
+
+função media_de_todos_elementos(){
+
+  var soma = 0;
+
+  var i;
+
+  var j;
+
+  var cont = 0;
+
+  para (i = 0; i < 3; i = i + 1) {
+
+    para (j = 0; j < 3; j = j + 1) {
+
+      soma = soma + matriz[i][j];
+
+      cont = cont + 1;
+
+    }
+
+  }
+
+  var media = soma / cont;
+
+  escreva("Soma de todos os elementos: " + texto(media));
+
+}
+
+ 
+
+
+var opcao = -1;
+
+
+
+enquanto (opcao != 0) {
+
+    escreva("===== MENU DE OPERAÇÕES =====");
+
+    escreva("1 - Soma da diagonal principal");
+
+    escreva("2 - Soma da diagonal secundária");
+
+    escreva("3 - Soma dos elementos de cada linha");
+
+    escreva("4 - Soma dos elementos de cada coluna");
+
+    escreva("5 - Soma de todos os elementos");
+
+    escreva("6 - Média de todos os elementos");
+
+    escreva("0 - Sair");
+
+    escreva("Digite a opção desejada:");
+
+
+
+    opcao = 7;
+
+
+    se(opcao == 1){
+
+      soma_da_diagonal_principal();
+
+      opcao = 0;
+
+    }senão se(opcao == 2){
+
+      soma_da_diagonal_secundaria();
+
+      opcao = 0;
+
+    }senão se(opcao == 3){
+
+      soma_de_cada_linha();        
+
+      opcao = 0;
+
+    }se(opcao == 4){
+
+      soma_de_cada_coluna();
+
+      opcao = 0;
+
+    }senão se(opcao == 5){
+
+      soma_de_todos_elementos();
+
+      opcao = 0;
+
+    }senão se(opcao == 6){
+
+      media_de_todos_elementos();        
+
+      opcao = 0;
+
+    }senão{
+
+      escreva("Opção invalida");
+
+      opcao = 0;
+
+    }
+
+}
+
